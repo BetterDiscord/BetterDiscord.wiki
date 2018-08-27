@@ -1,0 +1,1 @@
+Get themes and plugins from the `#theme repo` and `#plugin repo` channels in the [BetterDiscord support server](https://discord.gg/2HScm8j).
