@@ -20,7 +20,7 @@ The following fields can be defined in a META:
 
 |Name|Description|
 |-|:-|
-|`name`|The name of the theme or plugin.|
+|`name`|The name of the theme or plugin. (This is the only required field)|
 |`website`|A website URL leading to a website pertaining to the theme or plugin (e.g. The website of the author).|
 |`source`|A URL leading to the source of the theme or plugin (on GitHub or hosted elsewhere).|
 
