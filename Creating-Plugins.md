@@ -325,7 +325,7 @@ Removes some previously linked JS by [`linkJS`](#linkjsid-url).
 ## Custom Types
 
 #### Callback: CancelPatch
-Function with no arguments and no return value that may be called to revert changes made by {@link monkeyPatch} method, restoring (unpatching) original method.
+Function with no arguments and no return value that may be called to revert changes made by [`monkeyPatch`](#monkeypatchmodule-methodname-options) method, restoring (unpatching) original method.
 
 ***
 
