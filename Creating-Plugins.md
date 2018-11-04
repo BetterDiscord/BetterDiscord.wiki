@@ -178,6 +178,11 @@ Returns BandagedBD's instance of the core module. Only use this if you know what
 
 ***
 
+#### `getData(pluginName, key)`
+Alias for [loadData(pluginName, key)](#loaddatapluginname-key)
+
+***
+
 #### `getInternalInstance(node)`
 Gets the internal react instance for a particular node.
 
@@ -274,6 +279,11 @@ Saved some `data` for plugin `pluginName` under `key` key. Gets saved in the plu
 |`pluginName`|string|Which plugin this is being used for.|
 |`key`|string|Key for the data should be saved under.|
 |`data`|any|Data to save.|
+
+***
+
+#### `setData(pluginName, key, data)`
+Alias for [saveData(pluginName, key, data)](#savedatapluginname-key-data)
 
 ***
 
