@@ -171,6 +171,24 @@ Deletes some saved data for plugin `pluginName` with key `key`.
 
 ***
 
+#### `disableSetting(id)`
+Disables a BBD setting by id.
+
+|Parameter|Type|Description|
+|-|-|:-|
+|`id`|string|Id for the setting.|
+
+***
+
+#### `enableSetting(id)`
+Enables a BBD setting by id.
+
+|Parameter|Type|Description|
+|-|-|:-|
+|`id`|string|Id for the setting.|
+
+***
+
 #### `findModule(filter)`
 Searches for an internal Discord webpack module based on `filter`.
 
@@ -412,6 +430,15 @@ Determines if the input is valid and parseable JSON.
 |`data`|string|Data to test.|
 
 **@Returns** `{boolean}` - True if the data is valid, false otherwise.
+
+***
+
+#### `toggleSetting(id)`
+Toggles a BBD setting by id.
+
+|Parameter|Type|Description|
+|-|-|:-|
+|`id`|string|Id for the setting.|
 
 ***
 
