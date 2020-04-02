@@ -457,6 +457,9 @@ The following functions are available as a part of each `AddonAPI` object from `
 
 ## Properties
 
+#### `folder`
+String representing the resolved location of the user's addon folder.
+
 ## Methods
 
 #### `isEnabled(name)`
@@ -564,7 +567,3 @@ Zere's Plugin Library   | https://github.com/rauenzi/BDPluginLibrary | https://r
 ## Developer Tools
 
 Discord is an Electron app which is essentially Chromium, being as such you can access the Chrome developer tools with `Ctrl` + `Shift` + `i` on Windows or Linux and `Cmd` + `Opt` + `i` on macOS.
-
-## Add namespaces to your events
-
-When using jQuery and listening on events like `$(document).on('dblclick', ...)`, use a namespace such as `$(document).on('dblclick.myplugin', ...)` in order to easily unload all events with `$(document).off('dblclick.myplugin')` or `$(document).off('*.myplugin')` without affecting Discord and other plugins.
