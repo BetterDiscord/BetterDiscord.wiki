@@ -18,7 +18,7 @@ For those using TypeScript you can use [this](https://www.npmjs.com/package/@typ
 
 ## Plugins require a special header
 
-BandagedBD requires one line at the beginning of a plugin file to identify it. Please view the [[Plugin and Theme METAs|Plugin and Theme METAs]] page for information on that.
+BandagedBD requires information at the beginning of a plugin file to identify it. Please view the [[Plugin and Theme METAs|Plugin and Theme METAs]] page for information on that.
 
 ## Required Functions
 
